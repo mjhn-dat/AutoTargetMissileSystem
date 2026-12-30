@@ -4,36 +4,36 @@ This project demonstrates a DIY Arduino Auto Target Missile Launcher inspired by
 This project is designed for educational and demonstration purposes related to Arduino programming, robotics, automation, and sensor systems.
 
 Main Features:\
-    Demonstrates expansion of gases\
-    Automatic target detection \
-    Servo controlled launching system\ 
-    Ignition system \
-    Arduino based aiming system\     
+&emsp;    Demonstrates expansion of gases\
+&emsp;    Automatic target detection \
+&emsp;    Servo controlled launching system\ 
+&emsp;    Ignition system \
+&emsp;    Arduino based aiming system\     
 Components used:\
-    Arduino uno \
-    Ultrasonic sensor(HC-SR04)\
-    3xServo motors(SG90)\
-    Ignition coil/ High Voltage Module(5V to 5kV)\
-    Relay module\
-    5v power supply\ 
-    Jumper wires \
-    Breadboard\
-        Other Things:\
-            Syring (for missile)\
-            Wooden sticks to raise the platform\
-            Strong, stable wooden base \
-            Round plate, cardboard will work \
-            Ice cream sticks (avoid if possible)\
-            Butane gas / any flameable gas(lighter gas will work)\
+&emsp;    Arduino uno \
+&emsp;    Ultrasonic sensor(HC-SR04)\
+&emsp;    3xServo motors(SG90)\
+&emsp;    Ignition coil/ High Voltage Module(5V to 5kV)\
+&emsp;    Relay module\
+&emsp;    5v power supply\ 
+&emsp;    Jumper wires \
+&emsp;    Breadboard\
+&emsp;        Other Things:\
+&emsp;            Syring (for missile)\
+&emsp;            Wooden sticks to raise the platform\
+&emsp;            Strong, stable wooden base \
+&emsp;            Round plate, cardboard will work \
+&emsp;            Ice cream sticks (avoid if possible)\
+&emsp;            Butane gas / any flameable gas(lighter gas will work)\
 
 Wiring:\
-    Component           Arduino Pin\
-    Ultrasonic Echo	     2\
-    Ultrasonic Trig	     3\
-    Ignition Output	     4\
-    Rotary Servo	     9\
-    Arm Up/Down Servo	10\
-    Radar Servo	        11\
+&emsp;    Component&emsp;           Arduino Pin\
+&emsp;    Ultrasonic Echo&emsp;	     2\
+&emsp;    Ultrasonic Trig&emsp;	     3\
+&emsp;    Ignition Output&emsp;	     4\
+&emsp;    Rotary Servo&emsp;	     9\
+&emsp;    Arm Up/Down Servo&emsp;  	10\
+&emsp;    Radar Servo&emsp;	        11\
         NOTE:You can change the pin if your arduino pins are damaged, remember to change it in the code as well\
 System Operation:\
     System powers on and moves all servos to their initial positions.\
