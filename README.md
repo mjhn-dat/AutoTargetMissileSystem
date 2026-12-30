@@ -18,7 +18,6 @@ Components used:
     5v power supply 
     Jumper wires 
     Breadboard
-        
         Other Things:
             Syring (for missile)
             Wooden sticks to raise the platform
